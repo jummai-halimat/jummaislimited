@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jummai Halimat & S Limited</title>
+<style>
+:root{--bg:#fbf8f3;--card:#fff;--ink:#1f2a28;--mute:#5d6b68;--brand:#0f6b5c;--accent:#e0a526;--line:#e5dfd3;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141b1a;--card:#1d2726;--ink:#eef2f0;--mute:#9db0ac;--brand:#3cc3a8;--accent:#f0b93a;--line:#2e3b39}}
+:root[data-theme="dark"]{--bg:#141b1a;--card:#1d2726;--ink:#eef2f0;--mute:#9db0ac;--brand:#3cc3a8;--accent:#f0b93a;--line:#2e3b39}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.55}
+h1,h2,h3,.btn,nav,label,button{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:12px;padding-bottom:12px;gap:10px}
+.logo{font-weight:700;color:var(--brand);font-size:15px;font-family:system-ui,sans-serif}
+nav{display:flex;gap:14px;overflow-x:auto;font-size:14px}
+nav a{color:var(--ink);text-decoration:none;white-space:nowrap}
+.menu-btn,.drawer-head,.scrim{display:none}
+@media (max-width:767px),(max-width:1366px) and (hover:none) and (pointer:coarse){
+.menu-btn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;margin:-6px -8px -6px 0;background:transparent;border:0;border-radius:10px;color:var(--ink);cursor:pointer}
+.menu-btn:focus-visible,.drawer-close:focus-visible,nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+nav{position:fixed;top:0;right:0;bottom:0;width:min(80vw,300px);flex-direction:column;gap:0;overflow-y:auto;background:var(--card);border-left:1px solid var(--line);box-shadow:-12px 0 32px rgba(0,0,0,.18);padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px);font-size:17px;transform:translateX(100%);visibility:hidden;transition:transform .28s ease,visibility 0s linear .28s;z-index:20}
+nav.open{transform:none;visibility:visible;transition:transform .28s ease}
+.drawer-head{display:flex;justify-content:space-between;align-items:center;padding:12px 10px 12px 20px;border-bottom:1px solid var(--line)}
+.drawer-close{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;background:transparent;border:0;border-radius:10px;color:var(--ink);cursor:pointer}
+nav a{padding:14px 20px;border-bottom:1px solid var(--line)}
+nav a:active{background:var(--bg)}
+.scrim{display:block;position:fixed;inset:0;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .28s ease;z-index:15}
+.scrim.open{opacity:1;pointer-events:auto}
+body.nav-open{overflow:hidden}
+}
+@media (prefers-reduced-motion:reduce){nav,nav.open,.scrim{transition:none}}
+.hero{padding:48px 0 36px}
+.hero h1{font-size:clamp(28px,6vw,46px);line-height:1.12;margin:0 0 14px}
+.hero p{color:var(--mute);font-size:18px;max-width:560px}
+.btn{display:inline-block;background:var(--brand);color:#fff;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:600;border:0;font-size:15px;cursor:pointer;margin:6px 8px 0 0}
+.btn.alt{background:transparent;color:var(--brand);border:2px solid var(--brand)}
+section{padding:34px 0;border-top:1px solid var(--line)}
+section h2{font-size:26px;margin:0 0 6px}
+.sub{color:var(--mute);margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.card h3{margin:0 0 4px;font-size:16px}.card p{margin:0;color:var(--mute);font-size:14px}
+.tag{display:inline-block;background:var(--accent);color:#2a2100;font-size:12px;font-weight:700;padding:2px 8px;border-radius:99px;font-family:system-ui,sans-serif}
+form{display:grid;gap:12px;max-width:520px}
+label{font-size:14px;font-weight:600;display:grid;gap:4px}
+input,select,textarea{font:inherit;padding:11px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--ink);width:100%}
+.pay{border-left:4px solid var(--accent)}
+.pay dl{margin:8px 0 0;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:15px}
+.pay dt{color:var(--mute)}
+footer{border-top:1px solid var(--line);padding:24px 0 30px;color:var(--mute);font-size:14px;text-align:center}
+</style>
+</head>
+<body>
+<header><div class="wrap"><span class="logo">Jummai Halimat &amp; S Ltd</span>
+<button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-controls="siteNav" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav id="siteNav" aria-label="Main"><div class="drawer-head"><span class="logo">Menu</span><button class="drawer-close" id="menuClose" type="button" aria-label="Close menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><a href="#services">Services</a><a href="#training">Training</a><a href="#order">Order</a><a href="#pay">Pay</a><a href="#contact">Contact</a></nav><div class="scrim" id="navScrim" aria-hidden="true"></div></div></header>
+
+<main class="wrap">
+<div class="hero">
+<h1>Typing, printing and training, all in one place.</h1>
+<p>Jummai Halimat &amp; S Limited helps you get documents done fast and helps students learn real skills.</p>
+<a class="btn" href="#order">Send my work</a><a class="btn alt" href="#training">Register for class</a>
+</div>
+
+<section id="services"><h2>What we do</h2><p class="sub">Quick, neat and affordable.</p>
+<div class="grid">
+<div class="card"><h3>Typing</h3><p>Letters, CVs, projects, reports and more.</p></div>
+<div class="card"><h3>Printing &amp; Photocopying</h3><p>Clear black-and-white and colour copies.</p></div>
+<div class="card"><h3>Lamination</h3><p>Protect your IDs, certificates and documents.</p></div>
+<div class="card"><h3>Scanning</h3><p>Sharp scans delivered to you digitally.</p></div>
+<div class="card"><h3>Online Registration</h3><p>We handle your online forms and registrations.</p></div>
+<div class="card"><h3>Training</h3><p>Hands-on lessons for students, online or in person.</p></div>
+</div></section>
+
+<section id="training"><h2>Our courses</h2><p class="sub">Hands-on training, online or in person.</p>
+<div class="grid" style="margin-bottom:28px">
+<div class="card"><h3>MS Word</h3><p>₦20,000</p></div>
+<div class="card"><h3>PowerPoint</h3><p>₦20,000</p></div>
+<div class="card"><h3>Excel</h3><p>₦20,000</p></div>
+<div class="card"><h3>CorelDraw</h3><p>₦20,000</p></div>
+<div class="card"><h3>Internet</h3><p>₦25,000</p></div>
+<div class="card"><h3>System Software Installation</h3><p>₦25,000</p></div>
+<div class="card"><h3>Basic System Maintenance</h3><p>₦25,000</p></div>
+<div class="card"><h3>AI Video Generation</h3><p>₦30,000</p></div>
+</div>
+<h2>Student registration</h2><p class="sub">Fill the form and we will confirm your place.</p>
+<form id="regForm">
+<label>Full name<input name="name" required></label>
+<label>Phone / WhatsApp<input name="phone" type="tel" required></label>
+<label>Email<input name="email" type="email"></label>
+<label>Course<select name="course"><option>MS Word - ₦20,000</option><option>PowerPoint - ₦20,000</option><option>Excel - ₦20,000</option><option>CorelDraw - ₦20,000</option><option>Internet - ₦25,000</option><option>System Software Installation - ₦25,000</option><option>Basic System Maintenance - ₦25,000</option><option>AI Video Generation - ₦30,000</option></select></label>
+<label>Class type<select name="mode"><option>Online</option><option>In person</option></select></label>
+<button class="btn" type="submit">Register on WhatsApp</button>
+</form>
+<p class="sub" style="margin-top:14px">Online classes: after payment, we send your class link (Zoom / Google Meet / WhatsApp).</p>
+</section>
+
+<section id="order"><h2>Send us your work</h2><p class="sub">Describe the job and attach files in WhatsApp or email. We deliver it back to you digitally or for pickup.</p>
+<form id="orderForm">
+<label>Your name<input name="name" required></label>
+<label>Service<select name="service"><option>Typing</option><option>Printing</option><option>Photocopying</option><option>Lamination</option><option>Scanning</option><option>Online registration</option></select></label>
+<label>Delivery<select name="delivery"><option>Send softcopy to me</option><option>I will pick up</option></select></label>
+<label>Details<textarea name="details" rows="3" required></textarea></label>
+<button class="btn" type="submit">Send order on WhatsApp</button>
+</form></section>
+
+<section id="pay"><h2>Make a payment</h2><p class="sub">For student fees or customer jobs.</p>
+<div class="card pay"><span class="tag">Bank transfer</span>
+<dl><dt>Account name</dt><dd>Jummai Halimat Hassan</dd><dt>Bank</dt><dd>First Bank</dd><dt>Account number</dt><dd>3132344358</dd></dl>
+<p style="margin-top:12px">After paying, send your receipt on WhatsApp with your name so we can confirm.</p>
+<a class="btn" id="receiptBtn" href="#">Send payment receipt</a></div></section>
+
+<section id="contact"><h2>Contact us</h2><p class="sub">We reply as quickly as we can.</p>
+<a class="btn" id="waBtn" href="#">Chat on WhatsApp</a><a class="btn alt" id="mailBtn" href="#">Email us</a>
+<p class="sub" style="margin-top:14px">Phone / WhatsApp: 09137108149<br>Shop no. 15, Nana Firdausi Plaza, Dakwa Road, Dei-Dei, FCT-Abuja</p></section>
+</main>
+
+<footer><div class="wrap">&copy; Jummai Halimat &amp; S Limited. A private limited liability company.</div></footer>
+
+<script>
+var WA="2349137108149",EMAIL="hassanjummai2018@gmail.com";
+function wa(t){return "https://wa.me/"+WA+"?text="+encodeURIComponent(t)}
+document.getElementById("waBtn").href=wa("Hello, I would like to make an enquiry.");
+document.getElementById("receiptBtn").href=wa("Hello, I have made a payment. My name: ");
+document.getElementById("mailBtn").href="mailto:"+EMAIL;
+function hook(id,fn){document.getElementById(id).addEventListener("submit",function(e){e.preventDefault();var d=new FormData(e.target),o={};d.forEach(function(v,k){o[k]=v});window.open(wa(fn(o)),"_blank")})}
+hook("regForm",function(o){return "Student registration\nName: "+o.name+"\nPhone: "+o.phone+"\nEmail: "+(o.email||"-")+"\nCourse: "+o.course+"\nClass: "+o.mode});
+hook("orderForm",function(o){return "New order\nName: "+o.name+"\nService: "+o.service+"\nDelivery: "+o.delivery+"\nDetails: "+o.details});
+(function(){
+var nav=document.getElementById("siteNav"),btn=document.getElementById("menuBtn"),scrim=document.getElementById("navScrim"),mq=window.matchMedia("(max-width:767px),(max-width:1366px) and (hover:none) and (pointer:coarse)");
+function setOpen(open){nav.classList.toggle("open",open);scrim.classList.toggle("open",open);document.body.classList.toggle("nav-open",open);btn.setAttribute("aria-expanded",open);btn.setAttribute("aria-label",open?"Close menu":"Open menu");if(open){nav.querySelector("a").focus()}}
+btn.addEventListener("click",function(){setOpen(!nav.classList.contains("open"))});
+document.getElementById("menuClose").addEventListener("click",function(){setOpen(false);btn.focus()});
+scrim.addEventListener("click",function(){setOpen(false)});
+nav.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){setOpen(false)})});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&nav.classList.contains("open")){setOpen(false);btn.focus()}});
+mq.addEventListener("change",function(e){if(!e.matches)setOpen(false)});
+})();
+</script>
+</body>
+</html>
